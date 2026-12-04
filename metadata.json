@@ -1,0 +1,6 @@
+{
+  "name": "Masar Taxi",
+  "description": "Simple one-page taxi booking website with instant WhatsApp dispatch in Arabic and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
